@@ -4,6 +4,6 @@
   "apkUrl": "https://raw.githubusercontent.com/nailscansupport-boop/Azkark-/main/azkarak.apk",
   "message": "يتوفر تحديث جديد لتطبيق أذكارك 1.7. حدّث الآن للاستمتاع بأحدث التحسينات.",
   "announcement": "تحديث أمان وحماية ومراجعة شاملة للتطبيق إن شاء الله، لتحسين تجربتك والحفاظ على خصوصيتك.",
-  "appEnabled": true,
+  "appEnabled": false,
   "disabledMessage": "التطبيق متوقف مؤقتًا، هنرجع قريب إن شاء الله."
 }
